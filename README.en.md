@@ -6,13 +6,13 @@ Manage DNS records in **Cloudflare** from the command line â€” one Python f
 
 ## ðŸ“– User guide
 
-Full guide (landing page + walkthrough): **https://linnoff88-dev.github.io/
+Full guide (landing page + walkthrough): **https://linnoff88-dev.github.io/arckhe-cf-dns/
 
 ## Install
 
 ```bash
-git clone https://github.com/linnoff88-dev/cf-dns
-install -m 755 cf-dns/cf-dns.py ~/bin/cf-dns.py
+git clone https://github.com/linnoff88-dev/arckhe-cf-dns
+install -m 755 arckhe-cf-dns/cf-dns.py ~/bin/cf-dns.py
 export CLOUDFLARE_API_TOKEN=seu_token     # or: export CF_ENV_FILE=~/.env
 ```
 

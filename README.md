@@ -1,76 +1,65 @@
-# ê°Å¸ÅÂ cf-dns
+[![arckhe-cf-dns — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cf-dns/)
 
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+# 🌐 cf-dns
 
+**🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-**ê°Å¸â¡Â§ê°Å¸â¡Â· [PortuguêÂªs](README.md) êÂ· ê°Å¸â¡Âºê°Å¸â¡Â¸ [English](README.en.md) êÂ· ê°Å¸â¡Âªê°Å¸â¡Â¸ [EspaêÂ±ol](README.es.md)**
+Registro de DNS no **Cloudflare** pela linha de comando — um arquivo Python, zero dependências.
 
-Registro de DNS no **Cloudflare** pela linha de comando ê¢â¬â um arquivo Python, zero dependêÂªncias.
+## 📖 Guia de uso
 
-## ê°Å¸ââ Guia de uso
-
-Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-cf-dns/guia/**
 
 ## Instalar
 
 ```bash
-git clone https://github.com/linnoff88-dev/cf-dns
+git clone https://github.com/linnoff88-dev/arckhe-cf-dns
 install -m 755 cf-dns/cf-dns.py ~/bin/cf-dns.py
 export CLOUDFLARE_API_TOKEN=seu_token     # ou: export CF_ENV_FILE=~/.env
 ```
 
-Requisitos: Python 3 (sêÂ³ a biblioteca padrêÂ£o) e um **API Token** do Cloudflare com
-permissêÂ£o `Zone ê¢â â DNS ê¢â â Edit` nas zonas que vocêÂª vai alterar
-(painel ê¢â â My Profile ê¢â â API Tokens ê¢â â Create Token ê¢â â template *Edit zone DNS*).
+Requisitos: Python 3 (só a biblioteca padrão) e um **API Token** do Cloudflare com
+permissão `Zone → DNS → Edit` nas zonas que você vai alterar
+(painel → My Profile → API Tokens → Create Token → template *Edit zone DNS*).
 
-O token vem da variêÂ¡vel `CLOUDFLARE_API_TOKEN` ou da linha `CLOUDFLARE_API_TOKEN=` de um
-arquivo `.env` apontado por `CF_ENV_FILE`. Nenhum segredo mora neste repositêÂ³rio.
+O token vem da variável `CLOUDFLARE_API_TOKEN` ou da linha `CLOUDFLARE_API_TOKEN=` de um
+arquivo `.env` apontado por `CF_ENV_FILE`. Nenhum segredo mora neste repositório.
 
 ## Usar
 
 ```bash
-cf-dns.py list   ARCKHê AI              # a zona inteira
-cf-dns.py list   ARCKHê AI dlp2         # sêÂ³ um nome
-cf-dns.py add    ARCKHê AI A rede 192.168.2.99
-cf-dns.py add    ARCKHê AI CNAME app destino.exemplo.com --ttl=300
-cf-dns.py add    ARCKHê AI A site 203.0.113.10 --proxied
-cf-dns.py delete ARCKHê AI <record_id>  # o id sai no `list`
+cf-dns.py list   https://linnoff88-dev.github.io/arckhe-cf-dns              # a zona inteira
+cf-dns.py list   https://linnoff88-dev.github.io/arckhe-cf-dns dlp2         # só um nome
+cf-dns.py add    https://linnoff88-dev.github.io/arckhe-cf-dns A rede 192.168.2.99
+cf-dns.py add    https://linnoff88-dev.github.io/arckhe-cf-dns CNAME app destino.exemplo.com --ttl=300
+cf-dns.py add    https://linnoff88-dev.github.io/arckhe-cf-dns A site 203.0.113.10 --proxied
+cf-dns.py delete https://linnoff88-dev.github.io/arckhe-cf-dns <record_id>  # o id sai no `list`
 ```
 
-### SubdomêÂ­nio novo no Vercel
+### Subdomínio novo no Vercel
 
-Cria o CNAME e o TXT de verificaêÂ§êÂ£o de uma vez, com o proxy desligado (com o proxy
-ligado a verificaêÂ§êÂ£o nêÂ£o passa):
+Cria o CNAME e o TXT de verificação de uma vez, com o proxy desligado (com o proxy
+ligado a verificação não passa):
 
 ```bash
-cf-dns.py vercel ARCKHê AI dlp2 \
+cf-dns.py vercel https://linnoff88-dev.github.io/arckhe-cf-dns dlp2 \
   820ed52053a39f8f.vercel-dns-017.com \
-  vc-domain-verify=dlp2.ARCKHê AI,5bc6ac41fe34ada1f4f9
+  vc-domain-verify=dlp2.https://linnoff88-dev.github.io/arckhe-cf-dns,5bc6ac41fe34ada1f4f9
 ```
 
-VêÂ¡rios TXT em `_vercel` convivem ê¢â¬â um por subdomêÂ­nio. Depois que o domêÂ­nio fica
-verificado, o TXT daquele subdomêÂ­nio pode ser removido.
+Vários TXT em `_vercel` convivem — um por subdomínio. Depois que o domínio fica
+verificado, o TXT daquele subdomínio pode ser removido.
 
-## ConvenêÂ§êÂµes que evitam dor de cabeêÂ§a
+## Convenções que evitam dor de cabeça
 
-1. **Rode `list` antes de qualquer alteraêÂ§êÂ£o** ê¢â¬â êÂ© assim que se descobre um registro jêÂ¡
+1. **Rode `list` antes de qualquer alteração** — é assim que se descobre um registro já
    ocupando o host.
-2. **Um A e um CNAME nêÂ£o coexistem no mesmo nome.** Trocar um pelo outro derruba o que
+2. **Um A e um CNAME não coexistem no mesmo nome.** Trocar um pelo outro derruba o que
    estava respondendo ali; anote o valor antigo antes de apagar.
-3. **Proxy desligado** para Vercel e para IP privado ê¢â¬â o Cloudflare nêÂ£o proxia endereêÂ§o
-   privado, e o proxy quebra a verificaêÂ§êÂ£o do Vercel.
-4. **TTL 60** enquanto algo estêÂ¡ sendo verificado; suba depois, se quiser.
+3. **Proxy desligado** para Vercel e para IP privado — o Cloudflare não proxia endereço
+   privado, e o proxy quebra a verificação do Vercel.
+4. **TTL 60** enquanto algo está sendo verificado; suba depois, se quiser.
 
-## LicenêÂ§a
+## Licença
 
-Uso interno ARCKHê. Sem garantias ê¢â¬â leia o script antes de rodar (sêÂ£o ~120 linhas).
-
----
-
-<div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
-</div>
+Uso interno ARCKHÉ AI. Sem garantias — leia o script antes de rodar (são ~120 linhas).

@@ -6,13 +6,13 @@ Registro de DNS en **Cloudflare** desde la lêÂ­nea de comandos: un archivo 
 
 ## ê°Å¸ââ GuêÂ­a de uso
 
-GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/
+GuêÂ­a completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-cf-dns/
 
 ## Instalar
 
 ```bash
-git clone https://github.com/linnoff88-dev/cf-dns
-install -m 755 cf-dns/cf-dns.py ~/bin/cf-dns.py
+git clone https://github.com/linnoff88-dev/arckhe-cf-dns
+install -m 755 arckhe-cf-dns/cf-dns.py ~/bin/cf-dns.py
 export CLOUDFLARE_API_TOKEN=seu_token     # ou: export CF_ENV_FILE=~/.env
 ```
 
