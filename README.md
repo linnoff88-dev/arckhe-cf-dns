@@ -1,4 +1,4 @@
-[![arckhe-cf-dns — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cf-dns/)
+[![arckhe-cf-dns — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-cf-dns/guia/index.html)
 
 # 🌐 cf-dns
 
