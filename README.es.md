@@ -26,12 +26,12 @@ archivo `.env` indicado por `CF_ENV_FILE`. NingêÂºn secreto estêÂ¡ en 
 ## Usar
 
 ```bash
-cf-dns.py list   ARCKHê AI              # toda la zona
-cf-dns.py list   ARCKHê AI dlp2         # solo un nombre
-cf-dns.py add    ARCKHê AI A rede 192.168.2.99
-cf-dns.py add    ARCKHê AI CNAME app destino.exemplo.com --ttl=300
-cf-dns.py add    ARCKHê AI A site 203.0.113.10 --proxied
-cf-dns.py delete ARCKHê AI <record_id>  # el id aparece en `list`
+cf-dns.py list   ARCKHÉ AI              # toda la zona
+cf-dns.py list   ARCKHÉ AI dlp2         # solo un nombre
+cf-dns.py add    ARCKHÉ AI A rede 192.168.2.99
+cf-dns.py add    ARCKHÉ AI CNAME app destino.exemplo.com --ttl=300
+cf-dns.py add    ARCKHÉ AI A site 203.0.113.10 --proxied
+cf-dns.py delete ARCKHÉ AI <record_id>  # el id aparece en `list`
 ```
 
 ### Nuevo subdominio en Vercel
@@ -40,9 +40,9 @@ Crea el CNAME y el TXT de verificaciêÂ³n de una sola vez, con el proxy desa
 activado, la verificaciêÂ³n no funciona):
 
 ```bash
-cf-dns.py vercel ARCKHê AI dlp2 \
+cf-dns.py vercel ARCKHÉ AI dlp2 \
   820ed52053a39f8f.vercel-dns-017.com \
-  vc-domain-verify=dlp2.ARCKHê AI,5bc6ac41fe34ada1f4f9
+  vc-domain-verify=dlp2.ARCKHÉ AI,5bc6ac41fe34ada1f4f9
 ```
 
 Varios TXT en `_vercel` pueden coexistir: uno por subdominio. DespuêÂ©s de verificar el dominio,
@@ -60,4 +60,4 @@ se puede eliminar el TXT de ese subdominio.
 
 ## Licencia
 
-Uso interno de ARCKHê. Sin garantêÂ­as: lee el script antes de ejecutarlo (son ~120 lêÂ­neas).
+Uso interno de ARCKHÉ. Sin garantêÂ­as: lee el script antes de ejecutarlo (son ~120 lêÂ­neas).

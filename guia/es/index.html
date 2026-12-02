@@ -38,8 +38,8 @@
   nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
   nav .brand .emoji{font-size:1.25rem}
   nav .sep{color:var(--mut);opacity:.45}
-  nav .ARCKHê{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
-  nav .ARCKHê:hover{filter:brightness(1.15)}
+  nav .ARCKHÉ{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .ARCKHÉ:hover{filter:brightness(1.15)}
   nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
   nav .pro:hover{filter:brightness(1.15)}
   nav .clubpro{display:inline-flex;align-items:center;gap:6px}
@@ -92,16 +92,16 @@
   footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
   .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
 </style>
-<link href="https://linnoff88-dev.github.io/arckhe-cf-dns/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-cf-dns/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-cf-dns/ hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://linnoff88-dev.github.io/arckhe-cf-dns/" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-cf-dns/" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-cf-dns/" hreflang="es" rel="alternate"/>  <meta name="viewport" content="width=device-width, initial-scale=1">
 </head>
-<body><div class="ARCKHê-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
+<body><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">PT</a><a href="../en/" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e8e6e0">EN</a><a href="./" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#0a0a14;background:#6C67BD">ES</a></div>
 <nav><div class="wrap">
 <a class="brand" href="#top"><span class="emoji">ê°Å¸ÅÂ</span> cf-dns</a>
 <span class="sep">|</span>
 <span class="clubpro">
-<a class="ARCKHê" href="https://ARCKHê AI" rel="noopener" target="_blank">ARCKHê AI</a>
+<a class="ARCKHÉ" href="https://ARCKHÉ AI" rel="noopener" target="_blank">ARCKHÉ AI</a>
 <span class="sep">-</span>
-<a class="pro" href="https://ARCKHê.pro" rel="noopener" target="_blank">PRO</a>
+<a class="pro" href="https://ARCKHÉ.pro" rel="noopener" target="_blank">PRO</a>
 </span>
 <div class="links">
 <a class="sec" href="#oque">QuêÂ© es</a>
@@ -167,7 +167,7 @@
 <span class="k">echo</span> <span class="s">'CLOUDFLARE_API_TOKEN=SEU_TOKEN'</span> &gt;&gt; ~/.env
 <span class="k">chmod</span> 600 ~/.env</pre></div>
 <div class="card"><h3>El dominio en Cloudflare</h3><p>La zona ya debe estar en la cuenta y el token debe tener acceso a ella. Si no lo tiene, el script lo indica en lugar de fallar en silencio.</p><pre><span class="c"># prueba de humo</span>
-<span class="k">./cf-dns.py</span> list ARCKHê AI</pre></div>
+<span class="k">./cf-dns.py</span> list ARCKHÉ AI</pre></div>
 </div>
 </div></section>
 <section id="guia"><div class="wrap">
@@ -192,45 +192,45 @@
 <div class="step"><div class="b">3</div><div>
 <h3>Mira antes de modificar</h3>
 <p>Siempre. El <code>list</code> muestra el tipo, el nombre, el valor, el estado del proxy y el <strong>id</strong> de cada registro ê¢â¬â y asêÂ­ descubres si hay un A ocupando el host que ibas a usar.</p>
-<pre><span class="k">./cf-dns.py</span> list ARCKHê AI          <span class="c"># toda la zona</span>
-<span class="k">./cf-dns.py</span> list ARCKHê AI dlp2     <span class="c"># solo un nombre</span></pre>
+<pre><span class="k">./cf-dns.py</span> list ARCKHÉ AI          <span class="c"># toda la zona</span>
+<span class="k">./cf-dns.py</span> list ARCKHÉ AI dlp2     <span class="c"># solo un nombre</span></pre>
 </div></div>
 <div class="step"><div class="b">4</div><div>
 <h3>Crea el registro</h3>
 <p>El nombre puede ser el subdominio puro (<code>rede</code>) o el dominio completo. El TTL predeterminado es de 60 segundos: êÂºtil mientras se verifica algo.</p>
 <pre><span class="c"># A apuntando a una IP</span>
-<span class="k">./cf-dns.py</span> add ARCKHê AI A rede <span class="s">192.168.2.99</span>
+<span class="k">./cf-dns.py</span> add ARCKHÉ AI A rede <span class="s">192.168.2.99</span>
 
 <span class="c"># CNAME con TTL mêÂ¡s alto</span>
-<span class="k">./cf-dns.py</span> add ARCKHê AI CNAME app <span class="s">destino.exemplo.com</span> --ttl=300
+<span class="k">./cf-dns.py</span> add ARCKHÉ AI CNAME app <span class="s">destino.exemplo.com</span> --ttl=300
 
 <span class="c"># con el proxy naranja activado (solo cuando tenga sentido)</span>
-<span class="k">./cf-dns.py</span> add ARCKHê AI A site <span class="s">203.0.113.10</span> --proxied</pre>
+<span class="k">./cf-dns.py</span> add ARCKHÉ AI A site <span class="s">203.0.113.10</span> --proxied</pre>
 </div></div>
 <div class="step"><div class="b">5</div><div>
 <h3>BêÂ³rralo cuando lo necesites</h3>
 <p>O <code>delete</code> usa el id que el <code>list</code> imprimiêÂ³ ê¢â¬â no el nombre. Es intencional: tienes que ver el registro antes de eliminarlo.</p>
-<pre><span class="k">./cf-dns.py</span> list   ARCKHê AI dlp2
-<span class="k">./cf-dns.py</span> delete ARCKHê AI <span class="s">76d14e9482f4b03f9d05a3c643f6cca7</span></pre>
+<pre><span class="k">./cf-dns.py</span> list   ARCKHÉ AI dlp2
+<span class="k">./cf-dns.py</span> delete ARCKHÉ AI <span class="s">76d14e9482f4b03f9d05a3c643f6cca7</span></pre>
 </div></div>
 </div></section>
 <section id="exemplos"><div class="wrap">
 <span class="chip">Ejemplos</span>
 <h2>Los dos casos que aparecen todas las semanas</h2>
-<p class="sub">Comandos reales, tomados del uso real en los dominios de ARCKHê.</p>
+<p class="sub">Comandos reales, tomados del uso real en los dominios de ARCKHÉ.</p>
 <div class="step"><div class="b">ê¢âÂ²</div><div>
 <h3>Subdominio nuevo en Vercel</h3>
 <p>Vercel pide dos cosas: un CNAME que apunte a <code>vercel-dns</code> y un TXT en <code>_vercel</code> demostrando que el dominio es tuyo. El subcomando <code>vercel</code> hace ambas cosas, ya con <strong>proxy desactivado</strong> ê¢â¬â con el proxy activado, la verificaciêÂ³n no pasa.</p>
-<pre><span class="k">./cf-dns.py</span> vercel ARCKHê AI dlp2 \
+<pre><span class="k">./cf-dns.py</span> vercel ARCKHÉ AI dlp2 \
   <span class="s">820ed52053a39f8f.vercel-dns-017.com</span> \
-  <span class="s">vc-domain-verify=dlp2.ARCKHê AI,5bc6ac41fe34ada1f4f9</span></pre>
+  <span class="s">vc-domain-verify=dlp2.ARCKHÉ AI,5bc6ac41fe34ada1f4f9</span></pre>
 <p>Varios TXT en <code>_vercel</code> conviven sin problema ê¢â¬â uno por subdominio. Cuando Vercel estêÂ© en verde, puedes quitar el TXT de ese subdominio.</p>
 </div></div>
 <div class="step"><div class="b">ê°Å¸ÂÂ </div><div>
 <h3>Nombre interno para una IP de la LAN</h3>
 <p>Puedes usar DNS pêÂºblico que apunte a una IP privada: solo se resuelve para quienes estêÂ¡n en la red (o en la VPN). El proxy debe estar desactivado: Cloudflare no aplica proxy a direcciones privadas.</p>
-<pre><span class="k">./cf-dns.py</span> add ARCKHê AI A rede <span class="s">192.168.2.99</span>
-<span class="c"># -&gt; rede.ARCKHê AI responde 192.168.2.99 dentro da LAN</span></pre>
+<pre><span class="k">./cf-dns.py</span> add ARCKHÉ AI A rede <span class="s">192.168.2.99</span>
+<span class="c"># -&gt; rede.ARCKHÉ AI responde 192.168.2.99 dentro da LAN</span></pre>
 </div></div>
 </div></section>
 <section id="roadmap"><div class="wrap">
@@ -247,7 +247,7 @@
 <div class="pill">Python 3 (stdlib)</div><div class="pill">Cloudflare API v4</div><div class="pill">Cero dependencias</div><div class="pill">CLI</div>
 <p style="margin-top:18px">cf-dns êÂ· DNS de Cloudflare desde la lêÂ­nea de comandos êÂ·
       <a href="https://github.com/linnoff88-dev/arckhe-cf-dns">linnoff88-dev/cf-dns</a> êÂ·
-      <a href="https://ARCKHê AI">ARCKHê AI</a></p>
+      <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
 </div>
 </footer>
 <script>
