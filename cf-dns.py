@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-cf-dns ê¢â¬â cadastro de DNS no Cloudflare pela API (o que eu faêÂ§o êÂ  mêÂ£o, em script).
+cf-dns — cadastro de DNS no Cloudflare pela API (o que eu faço à mão, em script).
 
-Credencial: variêÂ¡vel CLOUDFLARE_API_TOKEN, ou a linha CLOUDFLARE_API_TOKEN= de um
-.env (padrêÂ£o: ~/projetos/wifi/.env, ou o caminho em CF_ENV_FILE).
+Credencial: variável CLOUDFLARE_API_TOKEN, ou a linha CLOUDFLARE_API_TOKEN= de um
+.env (padrão: ~/projetos/wifi/.env, ou o caminho em CF_ENV_FILE).
 
 Uso:
   cf-dns.py list   <zona> [nome]
@@ -17,7 +17,7 @@ Exemplos:
   cf-dns.py vercel ARCKHê AI dlp2 820ed52053a39f8f.vercel-dns-017.com \\
                    vc-domain-verify=dlp2.ARCKHê AI,5bc6ac41fe34ada1f4f9
 
-SêÂ³ a biblioteca padrêÂ£o do Python 3 ê¢â¬â nada pra instalar.
+Só a biblioteca padrão do Python 3 — nada pra instalar.
 """
 import json, os, sys, urllib.request, urllib.error
 
@@ -55,7 +55,7 @@ def api(path, data=None, method="GET"):
 def zone_id(name):
     r = api("/zones?name=" + name)
     if not r.get("result"):
-        sys.exit(f"Zona {name} nêÂ£o encontrada (token sem acesso a ela?)")
+        sys.exit(f"Zona {name} não encontrada (token sem acesso a ela?)")
     return r["result"][0]["id"]
 
 
@@ -90,10 +90,10 @@ def cmd_delete(zona, rid):
 
 
 def cmd_vercel(zona, sub, alvo, txt):
-    """CNAME do subdomêÂ­nio + TXT de verificaêÂ§êÂ£o, do jeito que o Vercel pede."""
+    """CNAME do subdomínio + TXT de verificação, do jeito que o Vercel pede."""
     print("CNAME:")
     cmd_add(zona, "CNAME", sub, alvo, 60, False)     # proxy DESLIGADO, sempre
-    print("TXT de verificaêÂ§êÂ£o:")
+    print("TXT de verificação:")
     cmd_add(zona, "TXT", "_vercel", txt, 60, False)  # convive com os outros TXT
 
 
