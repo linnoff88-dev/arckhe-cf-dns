@@ -28,12 +28,12 @@ arquivo `.env` apontado por `CF_ENV_FILE`. Nenhum segredo mora neste repositóri
 ## Usar
 
 ```bash
-cf-dns.py list   https://linnoff88-dev.github.io/arckhe-cf-dns              # a zona inteira
-cf-dns.py list   https://linnoff88-dev.github.io/arckhe-cf-dns dlp2         # só um nome
-cf-dns.py add    https://linnoff88-dev.github.io/arckhe-cf-dns A rede 192.168.2.99
-cf-dns.py add    https://linnoff88-dev.github.io/arckhe-cf-dns CNAME app destino.exemplo.com --ttl=300
-cf-dns.py add    https://linnoff88-dev.github.io/arckhe-cf-dns A site 203.0.113.10 --proxied
-cf-dns.py delete https://linnoff88-dev.github.io/arckhe-cf-dns <record_id>  # o id sai no `list`
+cf-dns.py list   https://linnoff88-dev.github.io/arckhe-cf-dns/              # a zona inteira
+cf-dns.py list   https://linnoff88-dev.github.io/arckhe-cf-dns/ dlp2         # só um nome
+cf-dns.py add    https://linnoff88-dev.github.io/arckhe-cf-dns/ A rede 192.168.2.99
+cf-dns.py add    https://linnoff88-dev.github.io/arckhe-cf-dns/ CNAME app destino.exemplo.com --ttl=300
+cf-dns.py add    https://linnoff88-dev.github.io/arckhe-cf-dns/ A site 203.0.113.10 --proxied
+cf-dns.py delete https://linnoff88-dev.github.io/arckhe-cf-dns/ <record_id>  # o id sai no `list`
 ```
 
 ### Subdomínio novo no Vercel
@@ -42,9 +42,9 @@ Cria o CNAME e o TXT de verificação de uma vez, com o proxy desligado (com o p
 ligado a verificação não passa):
 
 ```bash
-cf-dns.py vercel https://linnoff88-dev.github.io/arckhe-cf-dns dlp2 \
+cf-dns.py vercel https://linnoff88-dev.github.io/arckhe-cf-dns/ dlp2 \
   820ed52053a39f8f.vercel-dns-017.com \
-  vc-domain-verify=dlp2.https://linnoff88-dev.github.io/arckhe-cf-dns,5bc6ac41fe34ada1f4f9
+  vc-domain-verify=dlp2.https://linnoff88-dev.github.io/arckhe-cf-dns,5bc6ac41fe34ada1f4f9/
 ```
 
 Vários TXT em `_vercel` convivem — um por subdomínio. Depois que o domínio fica
