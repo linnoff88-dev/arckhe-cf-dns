@@ -1,4 +1,4 @@
-# ê°Å¸ÅÂ cf-dns
+# 🌐 cf-dns
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -6,13 +6,13 @@ Registro de DNS en **Cloudflare** desde la línea de comandos: un archivo Python
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-cf-dns/
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-cf-dns/guia/es/**
 
 ## Instalar
 
 ```bash
 git clone https://github.com/linnoff88-dev/arckhe-cf-dns
-install -m 755 arckhe-cf-dns/cf-dns.py ~/bin/cf-dns.py
+install -m 755 cf-dns/cf-dns.py ~/bin/cf-dns.py
 export CLOUDFLARE_API_TOKEN=seu_token     # ou: export CF_ENV_FILE=~/.env
 ```
 
@@ -26,12 +26,12 @@ archivo `.env` indicado por `CF_ENV_FILE`. Ningún secreto está en este reposit
 ## Usar
 
 ```bash
-cf-dns.py list   ARCKHÉ AI              # toda la zona
-cf-dns.py list   ARCKHÉ AI dlp2         # solo un nombre
-cf-dns.py add    ARCKHÉ AI A rede 192.168.2.99
-cf-dns.py add    ARCKHÉ AI CNAME app destino.exemplo.com --ttl=300
-cf-dns.py add    ARCKHÉ AI A site 203.0.113.10 --proxied
-cf-dns.py delete ARCKHÉ AI <record_id>  # el id aparece en `list`
+cf-dns.py list   https://linnoff88-dev.github.io/arckhe-cf-dns/arckhe-cf-dns              # toda la zona
+cf-dns.py list   https://linnoff88-dev.github.io/arckhe-cf-dns/arckhe-cf-dns dlp2         # solo un nombre
+cf-dns.py add    https://linnoff88-dev.github.io/arckhe-cf-dns/arckhe-cf-dns A rede 192.168.2.99
+cf-dns.py add    https://linnoff88-dev.github.io/arckhe-cf-dns/arckhe-cf-dns CNAME app destino.exemplo.com --ttl=300
+cf-dns.py add    https://linnoff88-dev.github.io/arckhe-cf-dns/arckhe-cf-dns A site 203.0.113.10 --proxied
+cf-dns.py delete https://linnoff88-dev.github.io/arckhe-cf-dns/arckhe-cf-dns <record_id>  # el id aparece en `list`
 ```
 
 ### Nuevo subdominio en Vercel
@@ -40,9 +40,9 @@ Crea el CNAME y el TXT de verificación de una sola vez, con el proxy desactivad
 activado, la verificación no funciona):
 
 ```bash
-cf-dns.py vercel ARCKHÉ AI dlp2 \
+cf-dns.py vercel https://linnoff88-dev.github.io/arckhe-cf-dns/arckhe-cf-dns dlp2 \
   820ed52053a39f8f.vercel-dns-017.com \
-  vc-domain-verify=dlp2.ARCKHÉ AI,5bc6ac41fe34ada1f4f9
+  vc-domain-verify=dlp2.https://linnoff88-dev.github.io/arckhe-cf-dns/arckhe-cf-dns,5bc6ac41fe34ada1f4f9
 ```
 
 Varios TXT en `_vercel` pueden coexistir: uno por subdominio. Después de verificar el dominio,
@@ -60,4 +60,4 @@ se puede eliminar el TXT de ese subdominio.
 
 ## Licencia
 
-Uso interno de ARCKHÉ. Sin garantías: lee el script antes de ejecutarlo (son ~120 líneas).
+Uso interno de ARCKHÉ AI. Sin garantías: lee el script antes de ejecutarlo (son ~120 líneas).

@@ -12,10 +12,10 @@ Uso:
   cf-dns.py vercel <zona> <sub> <cname-alvo> <valor-do-txt>
 
 Exemplos:
-  cf-dns.py list   ARCKHê AI dlp2
-  cf-dns.py add    ARCKHê AI A rede 192.168.2.99
-  cf-dns.py vercel ARCKHê AI dlp2 820ed52053a39f8f.vercel-dns-017.com \\
-                   vc-domain-verify=dlp2.ARCKHê AI,5bc6ac41fe34ada1f4f9
+  cf-dns.py list   ARCKHÉ AI dlp2
+  cf-dns.py add    ARCKHÉ AI A rede 192.168.2.99
+  cf-dns.py vercel ARCKHÉ AI dlp2 820ed52053a39f8f.vercel-dns-017.com \\
+                   vc-domain-verify=dlp2.ARCKHÉ AI,5bc6ac41fe34ada1f4f9
 
 Só a biblioteca padrão do Python 3 — nada pra instalar.
 """

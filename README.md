@@ -44,7 +44,7 @@ ligado a verificação não passa):
 ```bash
 cf-dns.py vercel https://linnoff88-dev.github.io/arckhe-cf-dns/ dlp2 \
   820ed52053a39f8f.vercel-dns-017.com \
-  vc-domain-verify=dlp2.https://linnoff88-dev.github.io/arckhe-cf-dns,5bc6ac41fe34ada1f4f9/
+  vc-domain-verify=dlp2.https://linnoff88-dev.github.io/arckhe-cf-dns/arckhe-cf-dns,5bc6ac41fe34ada1f4f9/
 ```
 
 Vários TXT em `_vercel` convivem — um por subdomínio. Depois que o domínio fica
